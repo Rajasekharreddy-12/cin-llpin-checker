@@ -1,0 +1,58 @@
+:root {
+  /* Typography — Geist / clean system sans & monospace */
+  --font-sans: 'Geist', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto,
+    'Helvetica Neue', Arial, sans-serif;
+  --font-mono: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+    'Liberation Mono', monospace;
+
+  /* Brand Accents (FileSure-inspired lavender-purple, WCAG AA verified) */
+  --brand-primary: #864d94;      /* 6.1:1 on white — primary interactive accent */
+  --brand-primary-hover: #6f3d7b;
+  --brand-secondary: #a860b9;    /* Secondary lavender accent */
+  --brand-tint: #f6eff8;
+  --brand-tint-strong: #efe2f3;
+  --brand-border: #e4cee9;
+
+  /* Surfaces & Borders */
+  --page-bg: #f8f9fc;
+  --surface: #ffffff;
+  --surface-subtle: #f4f5f8;
+  --border: #e5e7eb;
+  --border-strong: #d1d5db;
+
+  /* Text Hierarchy (WCAG AA on #FFFFFF and #F8F9FC) */
+  --text-primary: #192839;
+  --text-body: #2c3543;
+  --text-secondary: #4e5968;
+  --text-muted: #5f6b7a;
+
+  /* Footer Dark Ink Palette */
+  --footer-bg: #0a0d12;
+  --footer-text: #e2e8f0;
+  --footer-muted: #a6b2c2;
+  --footer-border: rgba(255, 255, 255, 0.12);
+
+  /* Semantic Status Colors (accessible foregrounds on light tints) */
+  --valid-fg: #146c38;
+  --valid-bg: #ecfdf3;
+  --valid-border: #b7ebd0;
+
+  --review-fg: #92400e;
+  --review-bg: #fff8eb;
+  --review-border: #f3d299;
+
+  --invalid-fg: #b42318;
+  --invalid-bg: #fef3f2;
+  --invalid-border: #fecdca;
+
+  --info-fg: #1e429f;
+  --info-bg: #eff6ff;
+  --info-border: #c7d9fd;
+
+  /* Radii & Shadows (restrained, 4px/8px rhythm) */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 12px;
+  --radius-pill: 9999px;
+  --shadow-card: 0 1px 2px rgba(16, 24, 40, 0.04), 0 4px 16px rgba(16, 24, 40, 0.03);
+}
