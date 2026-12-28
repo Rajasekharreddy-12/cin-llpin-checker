@@ -41,6 +41,8 @@ cin-llpin-validation-*.csv
 playwright-report/
 test-results/
 .vercel/
+chatgpt-conversation.html
+chatgpt-conversation_files/
 hi.txt
 
 .vercel
