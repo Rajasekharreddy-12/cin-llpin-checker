@@ -6,7 +6,8 @@ A client-side bulk **Corporate Identification Number (CIN)** and **Limited Liabi
 
 ## Live Demo
 
-- **Production URL:** *Pending deployment (will be added once deployed)*
+- **Production URL:** https://cin-llpin-checker-eight.vercel.app
+- **GitHub Repository:** https://github.com/Rajasekharreddy-12/cin-llpin-checker
 
 ---
 
@@ -73,13 +74,11 @@ See [docs/architecture.md](docs/architecture.md) for full details.
 Requires **Node.js** (tested on `v24.19.0`, `npm 11.12.1`; Vite `8.x` requires Node `>=20.19` or `>=22.12`).
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/Rajasekharreddy-12/cin-llpin-checker.git
 cd cin-llpin-checker
 npm ci
 npm run dev
 ```
-
-*(Replace `<repository-url>` with the published GitHub repository URL once created.)*
 
 ---
 

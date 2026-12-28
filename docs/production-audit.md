@@ -88,4 +88,4 @@
 ## 8. Known Limitations & Remaining Submission Tasks
 
 - **Known limitations:** No checksum verification; 8 transitional state codes (`TS`, `OD`, `UT`, `UK`, `UA`, `CG`, `DH`, `LA`) remain `unconfirmed_reference`; `FLLPIN` format unresolved; spreadsheet apps may strip leading zeros on CSV import; live screen-reader (NVDA/VoiceOver) testing not executed.
-- **Remaining submission tasks:** Initialize Git & push to GitHub, finalize `README.md`, deploy to free static host, and prepare assessment submission artifacts (AI chat logs / demo video if required).
+- **Remaining submission tasks:** Export original ChatGPT and Antigravity transcripts into `ai-chats/`, connect GitHub auto-deploy in Vercel dashboard (optional, live site is already deployed at `https://cin-llpin-checker-eight.vercel.app`), and complete final submission audit / demo video if required.
